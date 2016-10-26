@@ -51,5 +51,5 @@ tbox:               10000000 switches in 1182 ms, 8460236 switches per second
 #### Windows Win7 (x64) + VirtualBox
 
 ```
-tbox:               10000000 switches in 1328 ms, 8097165 switches per second
+tbox:               10000000 switches in 843 ms, 126582278 switches per second
 ```
