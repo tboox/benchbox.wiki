@@ -44,5 +44,5 @@ tbox:               10000000 passes in 7714 ms, 1291822 passes per second
 #### Windows Win7 (x64) + VirtualBox
 
 ```
-tbox:               10000000 passes in 7782 ms, 5875440 passes per second
+tbox:               10000000 passes in 5078 ms, 1969279 passes per second
 ```
