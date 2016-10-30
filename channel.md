@@ -67,6 +67,12 @@ golang:             10000000 passes in 1135 ms, 8810572 passes per second
 #### ArchLinux (i386) + VirtualBox 
 
 ```
+tbox:               10000000 passes in 212 ms, 47169811 passes per second
+libmill:            10000000 passes in 3272 ms, 3056234 passes per second
+libtask:            10000000 passes in 1624 ms, 6157635 passes per second
+libgo(boost):       10000000 passes in 1720 ms, 5813953 passes per second
+libfiber(acl):      10000000 passes in 1779 ms, 5621135 passes per second
+golang:             10000000 passes in 768 ms, 13020833 passes per second
 ```
 
 #### LinuxMint (x86_64) + VirtaulBox
