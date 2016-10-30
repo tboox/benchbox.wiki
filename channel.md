@@ -1,4 +1,4 @@
-#### Run
+#### Run (no buffer)
 
 ```bash
 $ xmake coroutine -n channel
@@ -45,4 +45,31 @@ tbox:               10000000 passes in 7714 ms, 1291822 passes per second
 
 ```
 tbox:               10000000 passes in 5078 ms, 1969279 passes per second
+```
+
+#### Run (buffer: 10000)
+
+```bash
+$ xmake coroutine -n channel 10000
+```
+
+#### Macosx (x86_64)
+
+```
+```
+
+#### ArchLinux (i386) + VirtualBox 
+
+```
+```
+
+#### LinuxMint (x86_64) + VirtaulBox
+
+```
+tbox:               10000000 passes in 293 ms, 34129692 passes per second
+libmill:            10000000 passes in 1135 ms, 8810572 passes per second
+libtask:            10000000 passes in 1528 ms, 6544502 passes per second
+libgo(boost):       10000000 passes in 1362 ms, 7342143 passes per second
+libfiber(acl):      10000000 passes in 1510 ms, 6622516 passes per second
+golang:             10000000 passes in 782 ms, 12787723 passes per second
 ```
