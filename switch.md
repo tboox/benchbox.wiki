@@ -42,6 +42,8 @@ libfiber(acl):          10000000 switches in 342 ms, 29239766 switches per secon
 golang:                 10000000 switches in 1200 ms, 8333333 switches per second
 ```
 
+***
+
 #### Run (1000 coroutines)
 
 ```bash
