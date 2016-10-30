@@ -47,6 +47,8 @@ tbox:               10000000 passes in 7714 ms, 1291822 passes per second
 tbox:               10000000 passes in 5078 ms, 1969279 passes per second
 ```
 
+***
+
 #### Run (buffer: 10000)
 
 ```bash
